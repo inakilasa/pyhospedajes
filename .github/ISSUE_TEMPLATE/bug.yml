@@ -1,0 +1,25 @@
+name: Error
+description: Algo no funciona como se documenta
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: No pegues datos personales reales ni credenciales. Usa datos ficticios.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de pyhospedajes y de Python
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Pasos para reproducirlo
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado y resultado real
+    validations:
+      required: true
