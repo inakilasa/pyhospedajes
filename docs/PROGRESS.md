@@ -1,11 +1,11 @@
 # Estado (reescribir al cerrar cada tarea; máx. 40 líneas)
 
-Última tarea hecha: T01 (parcial: falta crear el repo público, push y CI en verde)
-Siguiente: T02 (tras cerrar lo pendiente de T01)
+Última tarea hecha: T01
+Siguiente: T02
 
 ## Decisiones
 - Alcance v0.1: parte de viajeros (PV), consulta de lote, anulación de lote, catálogos.
-- Nombre del paquete: pyhospedajes (import `pyhospedajes`). Repo previsto: inakilasa/pyhospedajes.
+- Nombre del paquete: pyhospedajes (import `pyhospedajes`). Repo público: github.com/inakilasa/pyhospedajes.
 - v0.1: el núcleo estable es el generador y validador de XML (con simulador). El cliente
   SOAP es experimental hasta que un probador real lo valide (T12).
 - Dev deps en pyproject: hypothesis, pip-audit, pyright, pytest, pytest-cov, ruff.
@@ -20,9 +20,8 @@ Siguiente: T02 (tras cerrar lo pendiente de T01)
 - `pre-commit run -a` solo ve archivos añadidos al índice (`git add` antes).
 
 ## Hitos públicos (para la solicitud final; solo hechos verificables)
-- (vacío)
+- Repo público con CI en verde (3.12/3.13, audit, zizmor) desde 2026-12-14.
 
 ## Humano pendiente
-- Aprobar `gh repo create pyhospedajes --public --source . --push` y comprobar CI en verde.
 - Ajustes web del repo (docs/ACCESOS.md, fila "Fin de T01").
 - Enviar el correo al Ministerio y buscar probador (docs/OUTREACH.md).

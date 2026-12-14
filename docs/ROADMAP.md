@@ -3,7 +3,7 @@
 Formato: id | modelo | esfuerzo | fecha orientativa | título. Detalle en docs/tasks/<id>.md.
 Las fechas se desplazan si hace falta; no se recuperan con prisas.
 
-- [~] T01 | sonnet | medium | 14 dic | Base del repo y toolchain de calidad
+- [x] T01 | sonnet | medium | 14 dic | Base del repo y toolchain de calidad
 - [ ] T02 | sonnet | medium | 15 dic | Notas de la especificación
 - [ ] T03 | sonnet | medium | 16 dic | Modelos Pydantic del parte de viajeros
 - [ ] T04 | sonnet | medium | 17 dic | Generador y validador del XML (núcleo estable)
